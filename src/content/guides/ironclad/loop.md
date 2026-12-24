@@ -12,9 +12,9 @@ order: 1
 
 AI 後期幾乎都想做成同一種牌組，分三步：
 
-1. **燒掉廢牌。** 用 Second Wind、Burning Pact、Fiend Fire、Sever Soul、Havoc、Corruption 在戰鬥中消耗打擊、防禦和狀態牌。
-2. **讓消耗有回報。** Feel No Pain 每消耗一張得 3 格擋（升級 4），Dark Embrace 每消耗一張抽 1 張。兩張都在場，燒牌就同時是防禦和抽牌。
-3. **循環剩下的牌。** 牌組只剩幾張時，每回合都能把它們再打一遍：Pommel Strike 和 Shrug It Off 補抽牌，Rage 讓每次攻擊得 3 格擋（升級 5），Dropkick 對易傷的敵人會退 1 費並抽 1 張。
+1. **燒掉廢牌。** 用 [Second Wind](https://slaythespire.wiki.gg/wiki/Second_Wind)、[Burning Pact](https://slaythespire.wiki.gg/wiki/Burning_Pact)、[Fiend Fire](https://slaythespire.wiki.gg/wiki/Fiend_Fire)、[Sever Soul](https://slaythespire.wiki.gg/wiki/Sever_Soul)、[Havoc](https://slaythespire.wiki.gg/wiki/Havoc)、[Corruption](https://slaythespire.wiki.gg/wiki/Corruption) 在戰鬥中消耗打擊、防禦和狀態牌。
+2. **讓消耗有回報。** [Feel No Pain](https://slaythespire.wiki.gg/wiki/Feel_No_Pain) 每消耗一張得 3 格擋（升級 4），[Dark Embrace](https://slaythespire.wiki.gg/wiki/Dark_Embrace) 每消耗一張抽 1 張。兩張都在場，燒牌就同時是防禦和抽牌。
+3. **循環剩下的牌。** 牌組只剩幾張時，每回合都能把它們再打一遍：[Pommel Strike](https://slaythespire.wiki.gg/wiki/Pommel_Strike) 和 [Shrug It Off](https://slaythespire.wiki.gg/wiki/Shrug_It_Off) 補抽牌，[Rage](https://slaythespire.wiki.gg/wiki/Rage) 讓每次攻擊得 3 格擋（升級 5），[Dropkick](https://slaythespire.wiki.gg/wiki/Dropkick) 對易傷的敵人會退 1 費並抽 1 張。
 
 最小的例子：抽牌堆和棄牌堆都空了，手上只剩兩張 Dropkick，敵人有易傷。兩張會互相抽回來，費用也不會減少，可以一直打。
 
@@ -22,14 +22,14 @@ AI 後期幾乎都想做成同一種牌組，分三步：
 
 | 階段 | 目標 |
 |---|---|
-| 第一層前半 | 先拿能打的牌活下來：Carnage、Pommel Strike、Uppercut。看到 Shockwave、Battle Trance 直接拿 |
-| 第一層後半～第二層 | 湊消耗零件：1～2 張燒牌的牌，加上 Feel No Pain 或 Dark Embrace |
+| 第一層前半 | 先拿能打的牌活下來：[Carnage](https://slaythespire.wiki.gg/wiki/Carnage)、[Pommel Strike](https://slaythespire.wiki.gg/wiki/Pommel_Strike)、[Uppercut](https://slaythespire.wiki.gg/wiki/Uppercut)。看到 [Shockwave](https://slaythespire.wiki.gg/wiki/Shockwave)、[Battle Trance](https://slaythespire.wiki.gg/wiki/Battle_Trance) 直接拿 |
+| 第一層後半～第二層 | 湊消耗零件：1～2 張燒牌的牌，加上 [Feel No Pain](https://slaythespire.wiki.gg/wiki/Feel_No_Pain) 或 [Dark Embrace](https://slaythespire.wiki.gg/wiki/Dark_Embrace) |
 | 第二層～第三層 | 商店和事件持續刪牌，補抽牌和費用。不是零件的牌就跳過 |
 | 第四層前 | 確認循環轉得起來，留著 Fairy in a Bottle 當保險 |
 
 AI 比這張表更貪：它會在第 1 樓就拿 Dark Embrace，或在第一層商店先買 The Abacus。早拿的代價是前幾場更難打，血量吃緊時不要跟。
 
-湊不到消耗零件時不要硬做。AI 也會改走 Snecko Eye、疊力量或 Barricade。
+湊不到消耗零件時不要硬做。AI 也會改走 Snecko Eye、疊力量或 [Barricade](https://slaythespire.wiki.gg/wiki/Barricade)。
 
 ## 火堆：AI 比真人高手更常休息
 

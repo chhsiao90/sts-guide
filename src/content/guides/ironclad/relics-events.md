@@ -33,7 +33,7 @@ order: 3
 | Fusion Hammer | 1.8 | 44% |
 
 - Runic Pyramid 讓手牌留到湊齊，是整場影響最大的一次選擇。
-- Runic Cube 每次失血抽 1 張，和 Offering、Bloodletting 這類自傷牌很合，AI 第一層打完就願意拿。
+- Runic Cube 每次失血抽 1 張，和 [Offering](https://slaythespire.wiki.gg/wiki/Offering)、[Bloodletting](https://slaythespire.wiki.gg/wiki/Bloodletting) 這類自傷牌很合，AI 第一層打完就願意拿。
 - **不一定要拿加費用的遺物。** 100 場裡有 31 場完全沒有。便宜的循環牌組比較缺抽牌，不缺費用。
 - Velvet Choker、Busted Crown、Ectoplasm、Sacred Bark、Black Blood 幾乎不拿。每回合最多 6 張牌的 Velvet Choker 直接卡死循環。
 
@@ -42,8 +42,8 @@ order: 3
 | 類別 | 買得最勤的（出現時的購買率） |
 |---|---|
 | 遺物 | The Abacus 70%、Membership Card 65%、Centennial Puzzle 64%、Toolbox 60%、Bag of Preparation 59%、Frozen Eye 57% |
-| 牌 | Feel No Pain 66%、Dark Embrace 53%、Second Wind 50%、Shockwave 48%、Offering 48% |
-| 無色牌 | Apotheosis 46%、Panic Button 19%、Flash of Steel 18% |
+| 牌 | [Feel No Pain](https://slaythespire.wiki.gg/wiki/Feel_No_Pain) 66%、[Dark Embrace](https://slaythespire.wiki.gg/wiki/Dark_Embrace) 53%、[Second Wind](https://slaythespire.wiki.gg/wiki/Second_Wind) 50%、[Shockwave](https://slaythespire.wiki.gg/wiki/Shockwave) 48%、[Offering](https://slaythespire.wiki.gg/wiki/Offering) 48% |
+| 無色牌 | [Apotheosis](https://slaythespire.wiki.gg/wiki/Apotheosis) 46%、[Panic Button](https://slaythespire.wiki.gg/wiki/Panic_Button) 19%、[Flash of Steel](https://slaythespire.wiki.gg/wiki/Flash_of_Steel) 18% |
 | 藥水 | Fairy in a Bottle 85%、Power Potion 44%、Skill Potion 36% |
 | 刪牌 | 54%，第一層就願意買 |
 
@@ -88,7 +88,7 @@ Cursed Tome 的價值沒有扣掉讀書失去的血，實際沒有表面上那�
 | [Slavers](../../enemies/slavers/) | 1.3% | 11.4 |
 | [The Guardian](../../enemies/the-guardian/) | 1.1% | 26.0 |
 
-失血是淨值，已經算進 Burning Blood 和 Reaper 的回復。
+失血是淨值，已經算進 Burning Blood 和 [Reaper](https://slaythespire.wiki.gg/wiki/Reaper) 的回復。
 
 - 危險集中在前兩層的 Boss，那時引擎還沒成形。第一層 Boss 平均要失去 18～26 血，**進場前先把血量和過渡傷害準備好**。
 - 第三層 Boss 的死亡率都低於 1%，平均幾乎不失血。循環轉起來後，難關只剩心臟。
