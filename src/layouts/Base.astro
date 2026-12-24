@@ -1,15 +1,15 @@
 ---
 import '../styles/global.css';
+import { characters } from '../lib/characters';
 import { url } from '../lib/url';
 
 interface Props {
   title?: string;
   description?: string;
 }
-const { title, description = 'Slay the Spire 一代的觀者與戰士玩法、事件建議與菁英、Boss 攻略筆記。' } = Astro.props;
+const { title, description = 'Slay the Spire 一代的四角色玩法、事件建議與菁英、Boss 攻略筆記。' } = Astro.props;
 const nav = [
-  { href: url('watcher/'), label: '觀者' },
-  { href: url('ironclad/'), label: '戰士' },
+  ...characters.map((c) => ({ href: url(`${c.id}/`), label: c.name })),
   { href: url('events/'), label: '事件' },
   { href: url('enemies/'), label: '菁英與 Boss' },
 ];

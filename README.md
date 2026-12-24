@@ -1,6 +1,6 @@
 # sts-guide
 
-Slay the Spire 一代的個人攻略筆記：觀者與戰士玩法、事件建議、菁英與 Boss 打法。
+Slay the Spire 一代的個人攻略筆記：四角色玩法、事件建議、菁英與 Boss 打法。
 
 網站：<https://chhsiao90.github.io/sts-guide/>
 
@@ -18,4 +18,5 @@ npm run dev
 ## 來源
 
 遊戲數值對照 [Slay the Spire Wiki](https://slaythespire.wiki.gg/)。打法建議是整理的玩家通則，未逐條查證。
+獵手與機器人攻略的統計來自 [Slay-the-Spire-data](https://github.com/MaT1g3R/Slay-the-Spire-data)（Apache 2.0）。
 非官方網站，與 Mega Crit 無關。

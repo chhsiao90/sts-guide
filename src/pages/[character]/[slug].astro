@@ -1,0 +1,23 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { characters } from '../../lib/characters';
+import { url } from '../../lib/url';
+
+export async function getStaticPaths() {
+  const guides = await getCollection('guides');
+  return characters.flatMap((character) =>
+    guides
+      .filter((g) => g.id.startsWith(`${character.id}/`))
+      .map((guide) => ({ params: { character: character.id, slug: guide.id.replace(`${character.id}/`, '') }, props: { character, guide } })),
+  );
+}
+const { character, guide } = Astro.props;
+const { Content } = await render(guide);
+---
+
+<Base title={`${character.name}：${guide.data.title}`} description={guide.data.summary}>
+  <p><a href={url(`${character.id}/`)}>← {character.name}攻略</a></p>
+  <h1>{guide.data.title}</h1>
+  <Content />
+</Base>

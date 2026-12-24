@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-Personal Slay the Spire guide site in Traditional Chinese: Watcher and Ironclad play, event advice, elite/boss strategy. Covers **StS1 only**. Static Astro site, no backend; content is Markdown in the repo.
+Personal Slay the Spire guide site in Traditional Chinese: play guides for all four characters, event advice, elite/boss strategy. Covers **StS1 only**. Static Astro site, no backend; content is Markdown in the repo.
 
 ## Commands
 
@@ -21,6 +21,7 @@ Pushing to `main` runs all of these and deploys to GitHub Pages (`.github/workfl
 ## Architecture
 
 - `src/content.config.ts` defines three collections with strict zod schemas, so an unknown or missing frontmatter field fails the build. `events` and `enemies` keep facts (options, HP, moves, `advice`) in frontmatter and strategy in the body; pages in `src/pages/` render the frontmatter as tables and then the body. Adding a file to a collection is enough to publish it: detail pages, lists and home-page counts are generated.
+- `src/lib/characters.ts` lists the playable characters; the nav, home page and `src/pages/[character]/` routes come from it, with guides in `src/content/guides/<id>/`.
 - Interactive widgets are custom elements inside `.astro` components with plain TypeScript, no UI framework. Guides that embed one are `.mdx`; everything else is `.md`. Widget state goes through `src/lib/store.ts` (localStorage).
 - `src/lib/odds.ts` holds the draw-probability maths, separate from the component so it can be tested. `src/lib/stages.ts` feeds both the calculator presets and the stage bars.
 
