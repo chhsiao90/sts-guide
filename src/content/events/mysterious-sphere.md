@@ -14,4 +14,4 @@ Orb Walker 會逐回合增加力量，拖越久越危險。
 
 ## AI 參考
 
-常拒絕這場戰鬥。出自鐵甲戰士 A20 的 AI 統計（[Amber Eye](https://8e9f.github.io/amber_eye/)），觀者僅供參考。
+打開 56%，離開 44%。出自鐵甲戰士 A20 的 AI 統計（[Amber Eye](https://8e9f.github.io/amber_eye/)），觀者僅供參考。

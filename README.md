@@ -1,6 +1,6 @@
 # sts-guide
 
-Slay the Spire 一代的個人攻略筆記：觀者玩法、事件建議、菁英與 Boss 打法。
+Slay the Spire 一代的個人攻略筆記：觀者與戰士玩法、事件建議、菁英與 Boss 打法。
 
 網站：<https://chhsiao90.github.io/sts-guide/>
 

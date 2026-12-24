@@ -8,10 +8,12 @@ const [events, enemies, guides] = await Promise.all([
   getCollection('enemies'),
   getCollection('guides'),
 ]);
+const guideCount = (character: string) => guides.filter((g) => g.id.startsWith(`${character}/`)).length;
 const count = (kind: string) => enemies.filter((e) => e.data.kind === kind).length;
 const links = [
   { href: 'watcher/stance/', title: '姿態計算器', text: '調整牌組張數，看起手抽到進退牌的機率。' },
-  { href: 'watcher/', title: '觀者攻略', text: `${guides.length} 篇：節奏、選牌、能力牌、遺物、第二層菁英。` },
+  { href: 'watcher/', title: '觀者攻略', text: `${guideCount('watcher')} 篇：節奏、選牌、能力牌、遺物、第二層菁英。` },
+  { href: 'ironclad/', title: '戰士攻略', text: `${guideCount('ironclad')} 篇：整理自 A20 勝率九成的 AI，循環牌組、選牌、遺物與事件。` },
   { href: 'events/', title: '事件建議', text: `${events.length} 個事件，每個都有選項效果與一句建議。` },
   { href: 'enemies/', title: '菁英與 Boss', text: `${count('elite')} 種菁英、${count('boss')} 種 Boss 的招式與打法。` },
 ];

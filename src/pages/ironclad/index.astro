@@ -1,0 +1,14 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { url } from '../../lib/url';
+
+const guides = (await getCollection('guides', (g) => g.id.startsWith('ironclad/'))).sort((a, b) => a.data.order - b.data.order);
+---
+
+<Base title="戰士攻略">
+  <h1>戰士：把牌組燒薄，再循環剩下的牌</h1>
+  <ul class="list">
+    {guides.map((g) => <li><a href={url(`${g.id}/`)}><b>{g.data.title}</b><span>{g.data.summary}</span></a></li>)}
+  </ul>
+</Base>

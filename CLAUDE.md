@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-Personal Slay the Spire guide site in Traditional Chinese: Watcher play, event advice, elite/boss strategy. Covers **StS1 only**. Static Astro site, no backend; content is Markdown in the repo.
+Personal Slay the Spire guide site in Traditional Chinese: Watcher and Ironclad play, event advice, elite/boss strategy. Covers **StS1 only**. Static Astro site, no backend; content is Markdown in the repo.
 
 ## Commands
 
