@@ -1,0 +1,28 @@
+---
+import { stages } from '../lib/stages';
+---
+
+<div>
+  {
+    stages.map((s) => (
+      <div class="stage">
+        <b>{s.name}</b>
+        <div>
+          <div class="bar" aria-hidden="true">
+            {Array.from({ length: s.enter }, () => <i class="enter" />)}
+            {Array.from({ length: s.leave }, () => <i />)}
+          </div>
+          <small>{s.note}</small>
+        </div>
+      </div>
+    ))
+  }
+  <small>紅：進入牌；藍：退出牌。張數含起始牌，是經驗估計加機率計算，不是 AI 數據。</small>
+</div>
+
+<style>
+  .stage { display: grid; grid-template-columns: 7em 1fr; gap: 6px 14px; align-items: center; padding: 12px 0; border-top: 1px solid var(--line); }
+  .bar { display: flex; gap: 4px; }
+  .bar i { height: 24px; width: 24px; border-radius: 4px; background: #0d79bd; }
+  .bar .enter { background: var(--red); }
+</style>

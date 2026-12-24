@@ -1,0 +1,118 @@
+---
+import { stages } from '../lib/stages';
+
+const sliders = [
+  { id: 'deck', label: '牌組總張數', min: 10, max: 36, value: 18 },
+  { id: 'enter', label: '進憤怒的牌', min: 0, max: 8, value: 2 },
+  { id: 'leave', label: '退出的牌', min: 0, max: 8, value: 2 },
+];
+---
+
+<stance-calculator class="calc">
+  <div class="controls">
+    {
+      sliders.map((s) => (
+        <div class="row">
+          <label for={`calc-${s.id}`}>{s.label}</label>
+          <input id={`calc-${s.id}`} data-input={s.id} type="range" min={s.min} max={s.max} value={s.value} autocomplete="off" />
+          <output data-out={s.id} for={`calc-${s.id}`}>{s.value}</output>
+        </div>
+      ))
+    }
+    <div class="presets">
+      {stages.map((s, i) => <button type="button" data-preset={i}>{s.name}</button>)}
+    </div>
+    <div class="cards" data-cards role="img" aria-label="目前牌組的組成"></div>
+    <div class="key"><span>紅：進憤怒</span><span>亮藍：退出</span><span>灰藍：其他牌</span></div>
+  </div>
+  <div class="result" aria-live="polite">
+    <div class="odds">
+      <div><strong data-odds="leave"></strong>起手有退出牌</div>
+      <div><strong data-odds="enter"></strong>起手有進入牌</div>
+      <div><strong data-odds="both"></strong>兩種都有</div>
+    </div>
+    <p class="say" data-say></p>
+    <small>只算隨機抽 5 張，不含額外抽牌、保留牌和天生牌。</small>
+  </div>
+</stance-calculator>
+
+<script>
+  import { openingOdds } from '../lib/odds';
+  import { stages } from '../lib/stages';
+  import { load, save } from '../lib/store';
+
+  type Values = { deck: number; enter: number; leave: number };
+  const KEY = 'sts-guide:stance';
+  const fields = ['deck', 'enter', 'leave'] as const;
+
+  class StanceCalculator extends HTMLElement {
+    connectedCallback() {
+      const saved = load<Values>(KEY);
+      if (saved) this.set(saved);
+      this.addEventListener('input', () => this.draw());
+      this.addEventListener('click', (e) => {
+        const button = (e.target as HTMLElement).closest<HTMLElement>('[data-preset]');
+        if (!button) return;
+        this.set(stages[Number(button.dataset.preset)]!);
+        this.draw();
+      });
+      this.draw();
+    }
+
+    input(name: string) {
+      return this.querySelector<HTMLInputElement>(`[data-input=${name}]`)!;
+    }
+
+    set(values: Values) {
+      for (const f of fields) if (Number.isFinite(values[f])) this.input(f).value = String(values[f]);
+    }
+
+    draw() {
+      const [deck, enter, leave] = fields.map((f) => Number(this.input(f).value)) as [number, number, number];
+      const text = (sel: string, value: string) => (this.querySelector(sel)!.textContent = value);
+      fields.forEach((f) => text(`[data-out=${f}]`, this.input(f).value));
+
+      this.querySelector('[data-cards]')!.replaceChildren(
+        ...Array.from({ length: deck }, (_, i) => {
+          const card = document.createElement('i');
+          card.className = i < enter ? 'enter' : i < enter + leave ? 'leave' : '';
+          return card;
+        }),
+      );
+
+      const odds = openingOdds(deck, enter, leave);
+      for (const k of ['leave', 'enter', 'both'] as const) text(`[data-odds=${k}]`, `${Math.round(odds[k] * 100)}%`);
+      text(
+        '[data-say]',
+        odds.leave < 0.65
+          ? '下一張優先拿：退出牌。現在太容易卡在憤怒裡。'
+          : enter < leave / 2
+            ? '下一張優先拿：進入牌。退出夠了，但爆發會等太久。'
+            : '進退比例夠了。改拿抽牌、防禦，或刪打擊。',
+      );
+      save(KEY, { deck, enter, leave });
+    }
+  }
+  customElements.define('stance-calculator', StanceCalculator);
+</script>
+
+<style>
+  .calc { display: block; border-radius: 10px; overflow: hidden; margin: 1.5rem 0; color: #fff; }
+  .controls { background: var(--deep); padding: 1.25rem; }
+  .row { display: grid; grid-template-columns: 6.5em 1fr 2em; gap: 10px; align-items: center; min-height: 44px; }
+  .row output { font-size: 20px; font-weight: 700; text-align: right; }
+  input { width: 100%; height: 44px; accent-color: var(--gold); margin: 0; }
+  .presets { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 18px; }
+  button { min-height: 44px; padding: 0 14px; border: 2px solid #86abc6; border-radius: 6px; background: none; color: #fff; font: inherit; cursor: pointer; }
+  button:hover { background: #ffffff22; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(26px, 1fr)); gap: 5px; }
+  .cards :global(i) { aspect-ratio: 5/7; border-radius: 4px; background: #5b87a8; border: 2px solid #86abc6; }
+  .cards :global(.enter) { background: var(--red); border-color: #ffb3a5; }
+  .cards :global(.leave) { background: #a8e0ff; border-color: #fff; }
+  .key { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 14px; margin-top: 10px; }
+  .result { background: #b93220; padding: 1.25rem; }
+  .result small { color: #fff; }
+  .odds { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; line-height: 1.4; }
+  .odds strong { display: block; font-size: clamp(30px, 8vw, 52px); line-height: 1.1; }
+  .say { font-size: 18px; font-weight: 700; margin: 14px 0 6px; max-width: none; }
+</style>

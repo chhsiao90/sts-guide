@@ -1,0 +1,46 @@
+---
+const NEEDED = 3;
+const items = ['血量七成以上', 'Eruption 已升級', '有 2 張以上退出憤怒的牌', '有群攻，或一瓶能用的攻擊／防禦藥水'];
+---
+
+<elite-checklist data-needed={NEEDED}>
+  {
+    items.map((label) => (
+      <label>
+        <input type="checkbox" autocomplete="off" />
+        {label}
+      </label>
+    ))
+  }
+  <p aria-live="polite" data-verdict></p>
+</elite-checklist>
+
+<script>
+  import { load, save } from '../lib/store';
+
+  const KEY = 'sts-guide:elite-checklist';
+
+  class EliteChecklist extends HTMLElement {
+    connectedCallback() {
+      const boxes = [...this.querySelectorAll('input')];
+      load<boolean[]>(KEY)?.forEach((on, i) => boxes[i] && (boxes[i].checked = on));
+      const draw = () => {
+        const needed = Number(this.dataset.needed);
+        const count = boxes.filter((b) => b.checked).length;
+        this.querySelector('[data-verdict]')!.textContent =
+          count >= needed ? `符合 ${count} 項：可以打。` : `符合 ${count} 項：先繞路，至少要 ${needed} 項。`;
+        save(KEY, boxes.map((b) => b.checked));
+      };
+      this.addEventListener('input', draw);
+      draw();
+    }
+  }
+  customElements.define('elite-checklist', EliteChecklist);
+</script>
+
+<style>
+  elite-checklist { display: block; background: var(--deep); color: #fff; border-radius: 10px; padding: 0.5rem 1.25rem 1rem; margin: 1.5rem 0; }
+  label { display: flex; gap: 12px; align-items: center; min-height: 48px; border-bottom: 1px solid #4d7b9d; cursor: pointer; }
+  input { width: 24px; height: 24px; flex: none; accent-color: var(--gold); }
+  p { font-size: 20px; font-weight: 700; margin: 14px 0 0; }
+</style>

@@ -1,0 +1,35 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { actLabels, kindLabels } from '../../lib/labels';
+import { url } from '../../lib/url';
+
+const enemies = (await getCollection('enemies')).sort((a, b) => a.data.title.localeCompare(b.data.title));
+const groups = [1, 2, 3, 4].flatMap((act) =>
+  (['elite', 'boss'] as const).map((kind) => ({
+    label: `${actLabels[act]}${kindLabels[kind]}`,
+    items: enemies.filter((e) => e.data.act === act && e.data.kind === kind),
+  })),
+);
+---
+
+<Base title="菁英與 Boss">
+  <h1>菁英與 Boss</h1>
+  {
+    groups.map((g) => (
+      <section>
+        <h2>{g.label}</h2>
+        <ul class="list">
+          {g.items.map(({ id, data }) => (
+            <li>
+              <a href={url(`enemies/${id}/`)}>
+                <b>{data.title}</b> {data.zh && <small>{data.zh}</small>}
+                <span>{data.advice}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  }
+</Base>

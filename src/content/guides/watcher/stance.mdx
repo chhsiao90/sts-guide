@@ -1,0 +1,26 @@
+---
+title: 姿態與節奏
+summary: 先確定退得出來，再進憤怒。附起手機率計算器。
+order: 1
+---
+import StageBars from '../../../components/StageBars.astro';
+import StanceCalculator from '../../../components/StanceCalculator.astro';
+
+把你的牌組張數調進去，看起手 5 張抽不抽得到關鍵牌。
+
+<StanceCalculator />
+
+## 退出牌約占五分之一，進入牌約為一半
+
+<StageBars />
+
+## 兩回合的基本節奏
+
+1. **敵人要攻擊：進平靜。** 打 Vigilance 補格擋，並進入平靜。離開平靜時會多得 2 費。
+2. **下一回合：進憤怒爆發。** 打 Eruption 再接打擊。升級後接 4 張打擊約 57 傷害；未升級接 3 張約 45。
+
+## 進憤怒前，至少要有一個「是」
+
+- 這回合能打死牠嗎？
+- 牠這回合不攻擊嗎？
+- 手上有退出牌，而且留得出費用嗎？

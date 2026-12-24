@@ -1,0 +1,14 @@
+---
+title: "Secret Portal"
+acts: [3]
+condition: "遊戲時間超過 800 秒（13 分 20 秒）"
+options:
+  - name: "Enter the Portal"
+    effect: "立刻前往第三層 Boss。"
+  - name: "Leave"
+    effect: "無事發生。"
+advice: "牌組已經成形、血量也夠才進。要打第四層的話，先確認鑰匙齊了。"
+wiki: "Secret Portal"
+---
+
+進傳送門會跳過 Boss 前必定出現的火堆，所以 Ruby Key 必須先拿到。A20 的雙 Boss 照樣要打。

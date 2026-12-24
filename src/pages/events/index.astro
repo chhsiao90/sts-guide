@@ -1,0 +1,73 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { actLabels, formatActs } from '../../lib/labels';
+import { url } from '../../lib/url';
+
+const events = (await getCollection('events')).sort((a, b) => a.data.title.localeCompare(b.data.title));
+---
+
+<Base title="事件建議">
+  <h1>事件建議</h1>
+  <event-filter>
+    <label for="q">搜尋名稱或內容</label>
+    <input id="q" type="search" placeholder="例如 Golden Idol、刪除" autocomplete="off" />
+    <div class="acts" role="group" aria-label="層數">
+      <button type="button" data-act="" aria-pressed="true">全部</button>
+      {[1, 2, 3].map((a) => <button type="button" data-act={a} aria-pressed="false">{actLabels[a]}</button>)}
+    </div>
+    <p aria-live="polite"><small data-count>{events.length} 個事件</small></p>
+    <ul class="list">
+      {
+        events.map(({ id, data }) => (
+          <li
+            data-acts={data.acts.join(' ')}
+            data-text={[data.title, data.zh, data.advice, ...data.options.flatMap((o) => [o.name, o.effect])].join(' ').toLowerCase()}
+          >
+            <a href={url(`events/${id}/`)}>
+              <b>{data.title}</b> <small>{formatActs(data.acts)}</small>
+              <span>{data.advice}</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </event-filter>
+</Base>
+
+<script>
+  class EventFilter extends HTMLElement {
+    connectedCallback() {
+      const search = this.querySelector('input')!;
+      const buttons = [...this.querySelectorAll<HTMLButtonElement>('[data-act]')];
+      const items = [...this.querySelectorAll<HTMLElement>('li')];
+      let act = '';
+      const apply = () => {
+        const words = search.value.toLowerCase().split(/\s+/).filter(Boolean);
+        let shown = 0;
+        for (const li of items) {
+          const match = (!act || li.dataset.acts!.split(' ').includes(act)) && words.every((w) => li.dataset.text!.includes(w));
+          li.hidden = !match;
+          if (match) shown++;
+        }
+        this.querySelector('[data-count]')!.textContent = shown ? `${shown} 個事件` : '沒有符合的事件，換個關鍵字或層數。';
+      };
+      search.addEventListener('input', apply);
+      for (const b of buttons)
+        b.addEventListener('click', () => {
+          act = b.dataset.act!;
+          buttons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+          apply();
+        });
+    }
+  }
+  customElements.define('event-filter', EventFilter);
+</script>
+
+<style>
+  label { font-weight: 700; }
+  input { display: block; width: 100%; min-height: 46px; margin: 4px 0 12px; padding: 0 12px; font: inherit; color: inherit; background: var(--bg); border: 2px solid var(--line); border-radius: 6px; }
+  .acts { display: flex; flex-wrap: wrap; gap: 8px; }
+  button { min-height: 44px; padding: 0 16px; font: inherit; color: inherit; background: none; border: 2px solid var(--line); border-radius: 6px; cursor: pointer; }
+  button[aria-pressed='true'] { background: var(--deep); border-color: var(--deep); color: #fff; }
+</style>

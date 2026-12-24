@@ -1,0 +1,32 @@
+---
+title: "Sentries"
+zh: "哨兵"
+kind: elite
+act: 1
+hp:
+  - name: "Sentry ×3"
+    base: "38～42"
+    high: "39～45"
+traits:
+  - "每隻有 1 層人工製品"
+moves:
+  - name: "Bolt"
+    effect: "把 2 張 Dazed（A18：3）放進棄牌堆。"
+  - name: "Beam"
+    effect: "9 傷害（A3：10）。"
+pattern: "左右兩隻先 Bolt 再 Beam，中間那隻相反，之後各自輪流。"
+advice: "先集中打死左邊或右邊其中一隻，不要先打中間。"
+wiki: "Sentry"
+---
+
+## 通用打法
+
+- 先殺一側，可以避免每隔一回合同時挨兩道 Beam。
+- Dazed 會在洗牌後塞住手牌，最好在第一次洗牌前至少殺掉一隻。
+- 有群攻會輕鬆很多。
+
+## 觀者
+
+- 中間單獨攻擊的回合只有 9 傷害，在憤怒中約 18，比較能承受。
+- 兩側同時攻擊的回合，盡量待在平靜或中立。
+- Conclude、Bowling Bash 在這裡很有價值。

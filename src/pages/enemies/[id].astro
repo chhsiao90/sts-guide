@@ -1,0 +1,42 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { actLabels, kindLabels, wikiUrl } from '../../lib/labels';
+import { url } from '../../lib/url';
+
+export async function getStaticPaths() {
+  return (await getCollection('enemies')).map((enemy) => ({ params: { id: enemy.id }, props: { enemy } }));
+}
+const { enemy } = Astro.props;
+const { data } = enemy;
+const { Content } = await render(enemy);
+const highHp = data.kind === 'elite' ? 'A8 以上' : 'A9 以上';
+const hasOwners = data.moves.some((m) => m.by);
+---
+
+<Base title={data.title} description={data.advice}>
+  <p><a href={url('enemies/')}>← 菁英與 Boss</a></p>
+  <h1>{data.title}{data.zh && ` ${data.zh}`}</h1>
+  <div class="tags"><span class="tag">{actLabels[data.act]}</span><span class="tag">{kindLabels[data.kind]}</span></div>
+  <p class="advice">{data.advice}</p>
+  <h2>數值</h2>
+  <div class="table">
+    <table>
+      <thead><tr><th>敵人</th><th>生命</th><th>{highHp}</th></tr></thead>
+      <tbody>{data.hp.map((h) => <tr><td>{h.name}</td><td>{h.base}</td><td>{h.high}</td></tr>)}</tbody>
+    </table>
+  </div>
+  {data.traits.length > 0 && <ul>{data.traits.map((t) => <li>{t}</li>)}</ul>}
+  <h2>招式</h2>
+  <p>{data.pattern}</p>
+  <div class="table">
+    <table>
+      <thead><tr><th>招式</th>{hasOwners && <th>使用者</th>}<th>效果</th></tr></thead>
+      <tbody>
+        {data.moves.map((m) => <tr><td>{m.name}</td>{hasOwners && <td>{m.by}</td>}<td>{m.effect}</td></tr>)}
+      </tbody>
+    </table>
+  </div>
+  <Content />
+  <p><small>數值來源：<a href={wikiUrl(data.wiki)}>Wiki：{data.wiki}</a>。（A3：8）表示進階 3 以上改為 8。</small></p>
+</Base>

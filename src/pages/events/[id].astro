@@ -1,0 +1,32 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { formatActs, wikiUrl } from '../../lib/labels';
+import { url } from '../../lib/url';
+
+export async function getStaticPaths() {
+  return (await getCollection('events')).map((event) => ({ params: { id: event.id }, props: { event } }));
+}
+const { event } = Astro.props;
+const { data } = event;
+const { Content } = await render(event);
+---
+
+<Base title={data.title} description={data.advice}>
+  <p><a href={url('events/')}>← 事件建議</a></p>
+  <h1>{data.title}{data.zh && ` ${data.zh}`}</h1>
+  <div class="tags">
+    <span class="tag">{formatActs(data.acts)}</span>
+    {data.condition && <span class="tag">條件：{data.condition}</span>}
+  </div>
+  <p class="advice">{data.advice}</p>
+  <h2>選項</h2>
+  <div class="table">
+    <table>
+      <thead><tr><th>選項</th><th>效果</th></tr></thead>
+      <tbody>{data.options.map((o) => <tr><td>{o.name}</td><td>{o.effect}</td></tr>)}</tbody>
+    </table>
+  </div>
+  <Content />
+  <p><small>數值來源：<a href={wikiUrl(data.wiki)}>Wiki：{data.wiki}</a></small></p>
+</Base>
