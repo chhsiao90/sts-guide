@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import CharacterIcon from '../components/CharacterIcon.astro';
 import { characters } from '../lib/characters';
 import { url } from '../lib/url';
 
@@ -12,10 +13,10 @@ const [events, enemies, guides] = await Promise.all([
 const guideCount = (character: string) => guides.filter((g) => g.id.startsWith(`${character}/`)).length;
 const count = (kind: string) => enemies.filter((e) => e.data.kind === kind).length;
 const links = [
-  { href: 'watcher/stance/', title: '姿態計算器', text: '調整牌組張數，看起手抽到進退牌的機率。' },
-  ...characters.map((c) => ({ href: `${c.id}/`, title: `${c.name}攻略`, text: `${guideCount(c.id)} 篇：${c.text}` })),
-  { href: 'events/', title: '事件建議', text: `${events.length} 個事件，每個都有選項效果與一句建議。` },
-  { href: 'enemies/', title: '菁英與 Boss', text: `${count('elite')} 種菁英、${count('boss')} 種 Boss 的招式與打法。` },
+  { href: 'watcher/stance/', title: '姿態計算器', character: undefined, text: '調整牌組張數，看起手抽到進退牌的機率。' },
+  ...characters.map((c) => ({ href: `${c.id}/`, title: `${c.name}攻略`, character: c, text: `${guideCount(c.id)} 篇：${c.text}` })),
+  { href: 'events/', title: '事件建議', character: undefined, text: `${events.length} 個事件，每個都有選項效果與一句建議。` },
+  { href: 'enemies/', title: '菁英與 Boss', character: undefined, text: `${count('elite')} 種菁英、${count('boss')} 種 Boss 的招式與打法。` },
 ];
 ---
 
@@ -23,6 +24,6 @@ const links = [
   <h1>Slay the Spire 攻略筆記</h1>
   <p>只收錄一代。打到一半要查什麼，直接點進去。</p>
   <ul class="list">
-    {links.map((l) => <li><a href={url(l.href)}><b>{l.title}</b><span>{l.text}</span></a></li>)}
+    {links.map((l) => <li><a href={url(l.href)}><b>{l.character && <CharacterIcon character={l.character} />}{l.title}</b><span>{l.text}</span></a></li>)}
   </ul>
 </Base>

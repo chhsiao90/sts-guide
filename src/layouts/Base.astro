@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import CharacterIcon from '../components/CharacterIcon.astro';
 import { characters } from '../lib/characters';
 import { url } from '../lib/url';
 
@@ -9,9 +10,9 @@ interface Props {
 }
 const { title, description = 'Slay the Spire 一代的四角色玩法、事件建議與菁英、Boss 攻略筆記。' } = Astro.props;
 const nav = [
-  ...characters.map((c) => ({ href: url(`${c.id}/`), label: c.name })),
-  { href: url('events/'), label: '事件' },
-  { href: url('enemies/'), label: '菁英與 Boss' },
+  ...characters.map((c) => ({ href: url(`${c.id}/`), label: c.name, character: c })),
+  { href: url('events/'), label: '事件', character: undefined },
+  { href: url('enemies/'), label: '菁英與 Boss', character: undefined },
 ];
 ---
 
@@ -34,7 +35,7 @@ const nav = [
       <div class="wrap">
         <a class="brand" href={url()}>尖塔筆記</a>
         <nav aria-label="主選單">
-          {nav.map((n) => <a href={n.href} aria-current={Astro.url.pathname.startsWith(n.href) ? 'true' : undefined}>{n.label}</a>)}
+          {nav.map((n) => <a href={n.href} aria-current={Astro.url.pathname.startsWith(n.href) ? 'true' : undefined}>{n.character && <CharacterIcon character={n.character} />}{n.label}</a>)}
         </nav>
       </div>
     </header>

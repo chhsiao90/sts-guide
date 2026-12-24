@@ -1,0 +1,12 @@
+---
+import type { characters } from '../lib/characters';
+
+interface Props {
+  character: (typeof characters)[number];
+}
+const { character } = Astro.props;
+---
+
+<svg class="char-icon" viewBox="0 0 24 24" style={`background:${character.color}`} aria-hidden="true">
+  <path d={character.icon} fill="#fff" fill-rule="evenodd" />
+</svg>
