@@ -7,7 +7,7 @@ options:
     effect: "立刻前往第三層 Boss。"
   - name: "Leave"
     effect: "無事發生。"
-advice: "牌組已經成形、血量也夠才進。要打第四層的話，先確認鑰匙齊了。"
+advice: "通常離開，高手也都不進。只有牌組已經成形、又想避開剩下的戰鬥時才進；要打第四層得先確認鑰匙齊了。"
 wiki: "Secret Portal"
 ---
 

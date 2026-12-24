@@ -8,7 +8,7 @@ options:
     effect: "得到 2 次無色牌獎勵，失去 5 生命。"
   - name: "Recall 3"
     effect: "得到 3 次無色牌獎勵，失去 10 生命。"
-advice: "牌組已經成形就選 1 次；還缺關鍵功能才多付血。"
+advice: "血量允許就選 3 次，看到的無色牌最多，不喜歡的可以跳過。"
 wiki: "Sensory Stone"
 ---
 

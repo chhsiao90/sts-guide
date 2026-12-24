@@ -22,10 +22,18 @@ wiki: "Scrap Ooze"
 
 實際機率比按鈕顯示的高 1 個百分點。
 
+## 戰士
+
+[AI](../../ironclad/relics-events/)幾乎都會伸手，通常試 3～4 次；[真人高手](../../ironclad/relics-events/)也多半試到拿到為止。戰士生命多，付得起。
+
+## 獵手
+
+[高手](../../silent/relics-events/)多半試到拿到遺物才走。起始生命少，前面剛失血就別硬試。
+
+## 機器人
+
+[高手](../../defect/relics-events/)約一半中途放棄，血量下降就停。
+
 ## 觀者
 
-觀者起始生命較少，建議 1～2 次就停。
-
-## AI 參考
-
-約 96% 會伸手，通常 3～4 次。出自鐵甲戰士 A20 的 AI 統計（[Amber Eye](https://8e9f.github.io/amber_eye/)），觀者僅供參考。
+[高手](../../watcher/relics/)約一半中途放棄。觀者起始生命較少，建議 1～2 次就停。

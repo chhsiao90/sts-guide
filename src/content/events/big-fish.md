@@ -8,7 +8,7 @@ options:
     effect: "最大生命 +5。"
   - name: "Box"
     effect: "得到隨機遺物，並得到詛咒 Regret。"
-advice: "血量危險選 Banana；血量健康、之後有機會刪詛咒時選 Box；其他情況選 Donut。"
+advice: "血量低選 Banana，否則選 Donut。Box 會帶詛咒，很快能刪掉時才考慮。"
 wiki: "Big Fish"
 ---
 

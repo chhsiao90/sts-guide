@@ -36,6 +36,21 @@ wiki: "The Collector"
 - 用群攻同時削減三個目標最省事。
 - 有人工製品可以擋掉部分 Mega Debuff。
 
+## 戰士
+
+- Feel No Pain 給的格擋不受脆弱影響，Mega Debuff 之後仍然可靠。
+
+## 獵手
+
+- 這是獵手高手死亡率最高的一場（15%）。第 4 回合前盡量打出傷害。
+- Piercing Wail 能同時減 Collector 和兩隻 Torch Head 的攻擊。
+- Mega Debuff 可以用 Orange Pellets 清掉。
+
+## 機器人
+
+- 脆弱和虛弱都不影響球，Mega Debuff 之後靠冰球撐防禦。
+- 召喚後場上有三個敵人，Chill 給 3 顆冰球。
+
 ## 觀者
 
 - 第一回合沒有人攻擊，直接進憤怒輸出。

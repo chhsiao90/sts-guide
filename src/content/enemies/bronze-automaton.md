@@ -47,6 +47,21 @@ wiki: "Bronze Automaton"
 - Orb 偷走的是最稀有的牌，通常正是你的核心牌。
 - 減益要先打掉 3 層人工製品才會生效。
 
+## 戰士
+
+- Offering 或關鍵能力牌抽到就打，避免留在抽牌堆被 Stasis 偷走。
+- 有 Impervious 就留給 HYPER BEAM。
+
+## 獵手
+
+- Wraith Form 的無實體可以把 HYPER BEAM 變成 1 傷害，算好第 6 回合再開。
+- Piercing Wail、Malaise、中毒都會先被人工製品抵銷，先用小減益打掉 3 層。
+
+## 機器人
+
+- 這是機器人高手死亡率最高的一場（18%）。先算好第 6 回合的格擋，或留一層 Buffer 擋掉 HYPER BEAM。
+- 關鍵的 Echo Form 可能被 Stasis 偷走，抽到就儘早打。
+
 ## 觀者
 
 - 第一回合牠只召喚，不攻擊，可以直接進憤怒輸出。

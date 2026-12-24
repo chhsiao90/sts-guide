@@ -38,6 +38,16 @@ wiki: "Reptomancer"
 - 群攻可以一次清掉 Dagger。
 - 傷害夠高就直接打本體，牠死了戰鬥就結束。
 
+## 獵手
+
+- Dagger Spray 可以同時削兩把 Dagger。
+- 來不及清掉時，Piercing Wail 讓兩把 Dagger 的爆炸和本體攻擊都少 6 傷害。
+
+## 機器人
+
+- 開場有三個敵人，Chill 直接給 3 顆冰球。
+- 閃電球隨機打目標，不保證打到快爆炸的 Dagger，要留指定攻擊。
+
 ## 觀者
 
 - 第一回合本體不攻擊，只有兩把 Dagger 各打 9，可以考慮進憤怒清 Dagger。

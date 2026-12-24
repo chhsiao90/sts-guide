@@ -13,3 +13,7 @@ wiki: "Winding Halls"
 ---
 
 持有 Omamori 時選 Focus 可以免費回血，這時多半已是它最後能派上用場的機會。
+
+## 機器人
+
+[高手](../../defect/relics-events/)有三分之一選 Madness。機器人有 Echo Form、Meteor Strike 這類高費牌，被 Madness 抽中變成 0 費時收益很大。

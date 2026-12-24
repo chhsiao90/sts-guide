@@ -35,4 +35,4 @@ The site is served under `/sts-guide/` with trailing slashes. In `.astro` files 
 - Numbers come from slaythespire.wiki.gg; `wiki` is that page's title and becomes the source link. Its API rate-limits quickly, so batch titles in one `action=query` request.
 - Ascension changes are written inline: `14 傷害（A3：16）`. Enemy `hp.high` means A8+ for elites and A9+ for bosses.
 - Wiki text is CC BY-SA: restate facts in our own words, and do not copy prose or game images.
-- Body sections are `## 通用打法` and `## 觀者` for enemies; events use `## 觀者` only when the advice differs. Strategy is general player wisdom, not verified data, so don't present it as fact.
+- Character sections are `## 戰士`, `## 獵手`, `## 機器人`, `## 觀者`, in that order, after the general text (`## 通用打法` for enemies). Add one only when that character plays it differently; don't pad. Keep `advice` valid for every character. Event pages state the conclusion and link to the character's relics guide, which holds the pick counts. Strategy is general player wisdom, not verified data, so don't present it as fact.

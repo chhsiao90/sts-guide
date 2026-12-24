@@ -6,7 +6,7 @@ options:
     effect: "失去所有金幣。"
   - name: "Fight!"
     effect: "與三名強盜戰鬥，勝利得到 25～35 金、一般卡牌獎勵和 Red Mask。"
-advice: "身上沒什麼錢就付錢；錢多且牌組夠強就打。"
+advice: "通常直接打，獎勵不錯。牌組太弱、身上又沒什麼錢時才付錢。"
 wiki: "Masked Bandits"
 ---
 

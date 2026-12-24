@@ -12,12 +12,12 @@ options:
     effect: "失去 8% 最大生命（A15：10%）。"
   - name: "Leave"
     effect: "無事發生。"
-advice: "能拿就拿，通常用 Hide 或 Outrun 付代價。血量和牌組都吃緊時離開。"
+advice: "能拿就拿，代價通常選 Hide。血量和牌組都吃緊時離開。"
 wiki: "Golden Idol (Event)"
 ---
 
 Golden Idol 之後可以在 [Forgotten Altar](../forgotten-altar/) 換 Bloody Idol，或在 [The Moai Head](../the-moai-head/) 換 333 金。
 
-## AI 參考
+## 戰士
 
-常選擇放棄。出自鐵甲戰士 A20 的 AI 統計（[Amber Eye](https://8e9f.github.io/amber_eye/)），觀者僅供參考。
+[AI](../../ironclad/relics-events/)約一半放棄，[真人高手](../../ironclad/relics-events/)則每次都拿，幾乎都選 Hide。

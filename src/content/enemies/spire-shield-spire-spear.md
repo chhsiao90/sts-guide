@@ -42,6 +42,20 @@ wiki: "Spire Shield and Spire Spear"
 - 第 2 回合的 Skewer 和第 3 回合的 Smash 是兩個高峰，要先留好格擋。
 - 打完馬上就是 [Corrupt Heart](../corrupt-heart/)，別把藥水和血量都花在這裡。
 
+## 戰士
+
+- Burn 可以當 Second Wind 的燃料，配 Feel No Pain 換格擋。
+
+## 獵手
+
+- 兩隻都有人工製品，先打掉再用 Piercing Wail 對付 Skewer 的連擊。
+- Wraith Form 盡量留給心臟，除非這場已經有危險。
+
+## 機器人
+
+- Shield 的 Bash 有一半機率改扣 1 Focus，留一層 Artifact 可以擋掉。
+- 高手在這場平均失血約 18，比獵手的 7 高很多，別把它當過場。
+
 ## 觀者
 
 - 第 2、3 回合都有重擊，不要停在憤怒。

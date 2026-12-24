@@ -6,7 +6,7 @@ order: 3
 
 **價值**的算法見[選牌與升級](../cards/)：比次佳選項多幾個百分點勝率。數值由 [Amber Eye](https://8e9f.github.io/amber_eye/#tier-lists) 的圖表換算，會有些微誤差。
 
-## 開局祝福：先看帶代價的選項
+## 開局祝福（Neow）：先看帶代價的選項
 
 | 祝福 | 失去 10% 最大生命 | 受到 30% 生命傷害 | 其他代價 |
 |---|---|---|---|
@@ -19,6 +19,16 @@ order: 3
 - 沒有好的代價選項時，拿隨機普通遺物（1.7）或 100 金（1.0）。
 - **不要換首領遺物。** AI 從來不換，估計平均少 7～8 個百分點勝率。
 - 選稀有無色牌、加 20% 最大生命，AI 也幾乎不拿。
+
+### 真人高手怎麼選
+
+對照 147 場公開的真人 A20 戰士紀錄（83 場打贏心臟，56%）：vmService 50 場、cheg0 46 場、panacea108 51 場，來源是 [Slay-the-Spire-data](https://github.com/MaT1g3R/Slay-the-Spire-data)。括號裡是「選了幾次／出現幾次」。
+
+- **250 金**：不管什麼代價幾乎都選（13/15），和 AI 一致。
+- **轉化 2 張**：失去 10% 最大生命（8/8）或失去金幣（7/9）時選，換詛咒就不選（0/6）。
+- **隨機稀有遺物**：代價是失去 10% 最大生命時全選（10/10），比 AI 積極。
+- **沒有好的代價選項**：隨機普通遺物（17/25）或 100 金（22/39）。
+- **換首領遺物**：143 次只換了 5 次，也和 AI 一致。
 
 ## 首領遺物：Runic Pyramid 遠遠領先
 
@@ -71,6 +81,25 @@ order: 3
 | [Mind Bloom](../../events/mind-bloom/) | I am War 75～87%，從不選 I am Awake |
 
 共通的原則是：刪牌和轉化優先於升級基礎牌，局面已經很好時不多冒險。Ancient Writing 是和一般看法差最多的一個。多數玩家認為全部升級很強，打擊、防禦會留在牌組裡時，仍然可以選它。
+
+### 真人高手和 AI 不同的地方
+
+樣本是上面那 147 場真人紀錄，每個事件只有十幾到三十幾次，看方向就好。
+
+| 事件 | 真人高手的選擇 |
+|---|---|
+| [Council of Ghosts](../../events/council-of-ghosts/) | 接受 12 次、拒絕 5 次 |
+| [Ancient Writing](../../events/ancient-writing/) | Simplicity 13 次、Elegance 6 次 |
+| [Shining Light](../../events/shining-light/) | 進去 18 次、離開 4 次 |
+| [Living Wall](../../events/living-wall/) | Grow 12 次、Change 5 次 |
+| [Golden Idol](../../events/golden-idol/) | 25 次都拿，23 次選 Hide |
+| [Mysterious Sphere](../../events/mysterious-sphere/) | 35 次都開 |
+| [Vampires](../../events/vampires/) | 拒絕 8 次、接受 6 次 |
+| [Scrap Ooze](../../events/scrap-ooze/) | 23 次有 16 次摸到遺物才走 |
+| [Mind Bloom](../../events/mind-bloom/) | I am War 20 次、I am Rich 4 次、其他 2 次 |
+| [Golden Shrine](../../events/golden-shrine/) | Desecrate 10 次、Pray 2 次 |
+| [Ominous Forge](../../events/ominous-forge/) | Rummage 7 次、Forge 4 次 |
+| [The Mausoleum](../../events/the-mausoleum/) | 打開 11 次、離開 13 次 |
 
 Cursed Tome 的價值沒有扣掉讀書失去的血，實際沒有表面上那麼高。
 

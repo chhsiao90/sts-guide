@@ -6,7 +6,7 @@ options:
     effect: "得到 175 金（A15：150）和詛咒 Doubt。"
   - name: "Disagree"
     effect: "無事發生。"
-advice: "前面有商店就同意，刪掉詛咒後還有錢可用；沒有商店就拒絕。"
+advice: "多半拒絕。前面有商店，刪掉詛咒後還有錢可用時再同意。"
 wiki: "The Ssssserpent"
 ---
 

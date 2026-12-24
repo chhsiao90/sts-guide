@@ -27,6 +27,16 @@ wiki: "Gremlin Leader"
 - 清掉小地精後，首領多半會花一回合重新召喚，那就是輸出時機。
 - Encourage 會一直疊力量，不要拖太久。
 
+## 獵手
+
+- Dagger Spray、Noxious Fumes 會順便清掉小地精。
+- 首領和小地精一起攻擊的回合，Piercing Wail 能同時減全體傷害。
+
+## 機器人
+
+- 閃電球隨機打目標，想集中打首領就靠 Sunder 這類指定攻擊。
+- 有 Electrodynamics 時全體一起打，這場會輕鬆很多。
+
 ## 觀者
 
 - 首領 Rally! 或 Encourage 的回合，牠自己不攻擊；確認小地精的意圖後，是進憤怒的好機會。

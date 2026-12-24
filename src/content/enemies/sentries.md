@@ -25,6 +25,21 @@ wiki: "Sentry"
 - Dazed 會在洗牌後塞住手牌，最好在第一次洗牌前至少殺掉一隻。
 - 有群攻會輕鬆很多。
 
+## 戰士
+
+- Dazed 是虛無牌，留在手上會自己消耗，能觸發 Feel No Pain 和 Dark Embrace。
+- Shockwave 要先打掉人工製品，減傷才會生效。
+
+## 獵手
+
+- Dagger Spray 一次打三隻，是這場最好的過渡傷害。
+- Piercing Wail 和中毒第一次會被人工製品抵銷。
+
+## 機器人
+
+- Doom and Gloom、Sweeping Beam 能同時打三隻。
+- 場上三個敵人，Chill 一張就給 3 顆冰球，很快就能穩住。
+
 ## 觀者
 
 - 中間單獨攻擊的回合只有 9 傷害，在憤怒中約 18，比較能承受。

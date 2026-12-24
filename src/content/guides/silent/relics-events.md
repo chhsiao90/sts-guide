@@ -6,12 +6,13 @@ order: 3
 
 樣本是 146 場 A20，出處見[高手怎麼玩獵手](../plan/)。括號裡是「選了幾次／出現幾次」，分母只有十幾次的，看方向就好。
 
-## 開局祝福
+## 開局祝福（Neow）
 
 - **250 金**：不管代價是詛咒、扣最大生命還是扣血，出現 19 次全選。
 - **刪 2 張、轉化 2 張、隨機稀有遺物**：代價是失去 10% 最大生命時，15 次全選。
 - **沒有好的代價選項**：100 金（58%）或隨機普通遺物（48%）。
 - **換首領遺物**：139 次只換了 6 次。獵手的 Ring of the Snake 開場多抽 2 張，很值得留。
+- **3 瓶藥水**（12/34）、**隨機稀有牌**（8/29）、**Neow's Lament**（8/37）：偶爾選，前兩個在機器人和觀者的紀錄裡都沒人選。
 - 單純升級 1 張、加最大生命，幾乎不選。
 
 ## 首領遺物：Runic Pyramid 最優先
@@ -62,8 +63,10 @@ order: 3
 | [Masked Bandits](../../events/masked-bandits/) | 24 次都打 |
 | [Cursed Tome](../../events/cursed-tome/) | 17 次讀完 13 次 |
 | [The Nest](../../events/the-nest/) | 13 次排隊拿 Ritual Dagger、4 次拿錢 |
+| [The Mausoleum](../../events/the-mausoleum/) | 打開 13 次、離開 1 次 |
+| [Ominous Forge](../../events/ominous-forge/) | Forge 10 次、Rummage 6 次 |
 
 和[戰士 AI](../../ironclad/relics-events/) 差最多的有兩個：
 
-- **Council of Ghosts**：AI 幾乎都拒絕，獵手高手全收。[Apparition](https://slaythespire.wiki.gg/wiki/Apparition) 給無實體，獵手抽牌多，比較容易在需要時抽到。拿了之後有 60% 的場次會在火堆升級它，升級後不再虛無，可以留在牌組裡等時機。這也比本站事件頁「預設拒絕」的一般建議積極。
+- **Council of Ghosts**：AI 幾乎都拒絕，獵手高手全收。[Apparition](https://slaythespire.wiki.gg/wiki/Apparition) 給無實體，獵手抽牌多，比較容易在需要時抽到。拿了之後有 60% 的場次會在火堆升級它，升級後不再虛無，可以留在牌組裡等時機。
 - **Ancient Writing**：AI 選刪牌，獵手高手幾乎都升級全部打擊和防禦。起始各 5 張，牌組又不燒薄，升級的收益比較大。

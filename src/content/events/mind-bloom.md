@@ -18,6 +18,6 @@ wiki: "Mind Bloom"
 
 Normality 讓你每回合最多出 3 張牌，除非有 Omamori 或能馬上刪掉，否則不要選 I am Rich。
 
-## AI 參考
+## 戰士
 
-從不選會禁止回血的 I am Awake。出自鐵甲戰士 A20 的 AI 統計（[Amber Eye](https://8e9f.github.io/amber_eye/)），觀者僅供參考。
+[AI](../../ironclad/relics-events/)和[真人高手](../../ironclad/relics-events/)都以 I am War 為主。AI 從不選會禁止回血的 I am Awake：戰士的 Burning Blood 會跟著失效。

@@ -14,4 +14,4 @@ wiki: "Augmenter"
 
 ## 觀者
 
-Mutagenic Strength 只在開場給暫時力量，適合第一回合就能進憤怒連打的牌組。
+[高手](../../watcher/relics/)全部選轉化。Mutagenic Strength 只在開場給暫時力量，只適合第一回合就能進憤怒連打的牌組。
